@@ -37,7 +37,7 @@ app.put("/users/:id", (req, res) => {
     });
 });
 
-// DELETE
+// DELETEe
 app.delete("/users/:id", (req, res) => {
     const id = parseInt(req.params.id);
 
